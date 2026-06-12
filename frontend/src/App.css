@@ -1,0 +1,30 @@
+import './App.css';
+import ChatInput from './ChatInput'; // Make sure ChatInput.js exists!
+
+function App() {
+  const handleSendMessage = (message) => {
+    console.log('🎤 Message:', message);
+    // Connect to your Python FastAPI later!
+  };
+
+  return (
+    <div className="App">
+      <div className="chat-container">
+        <h1>🤖 Billmart Chatbot</h1>
+        
+        {/* Chat Messages Area */}
+        <div 
+          className="messages-area" 
+          style={{height: '400px', overflowY: 'auto', border: '1px solid #ddd', padding: '20px', margin: '20px 0'}}
+        >
+          <p>Hi! Ask me about invoices... 👋</p>
+        </div>
+        
+        {/* 🎙️ MIC + SEND BUTTONS */}
+        <ChatInput onSendMessage={handleSendMessage} />
+      </div>
+    </div>
+  );
+}
+
+export default App;

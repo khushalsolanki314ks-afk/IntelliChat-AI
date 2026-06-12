@@ -1,0 +1,16 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+python-dotenv==1.0.0
+google-generativeai==0.3.0
+
+# Security & Auth
+python-jose[cryptography]==3.3.0
+passlib==1.7.4
+PyJWT>=2.13.0
+bcrypt>=4.1.0
+
+# Utilities
+requests>=2.31.0
+aiofiles>=23.2.0
+python-multipart>=0.0.6
